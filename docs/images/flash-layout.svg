@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" role="img" aria-labelledby="title description">
+  <title id="title">CH32V307 串口和 WiFi 版 Flash 分区</title>
+  <desc id="description">前 16 KiB 是 Bootloader，接下来 48 KiB 用于运行 APP，再用 48 KiB 暂存新版。最后三页保存当前 APP 描述、更新状态和暂存镜像描述。校验后从暂存区复制到运行区。</desc>
+  <rect width="900" height="302" rx="20" fill="#edf5ff"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="30" y="49" fill="#112945" font-size="25" font-weight="bold">Flash 分区与固件安装</text>
+    <text x="30" y="78" fill="#355470" font-size="15">串口与 WiFi 版　·　物理地址从 0x08000000 开始</text>
+    <g stroke="#b9cee7" stroke-width="1.5">
+      <rect x="30" y="104" width="140" height="91" rx="10" fill="#fff"/>
+      <rect x="179" y="104" width="229" height="91" rx="10" fill="#d8eafe"/>
+      <rect x="417" y="104" width="229" height="91" rx="10" fill="#d8f1e7"/>
+      <rect x="655" y="104" width="215" height="91" rx="10" fill="#fff"/>
+    </g>
+    <g font-size="17" font-weight="bold" fill="#112945">
+      <text x="43" y="141">Bootloader</text><text x="193" y="141">APP 运行区</text>
+      <text x="431" y="141">固件暂存区</text><text x="669" y="141">描述与状态区</text>
+    </g>
+    <g font-size="14" fill="#355470">
+      <text x="43" y="173">16 KiB</text><text x="193" y="173">48 KiB · 0x08004000</text>
+      <text x="431" y="173">48 KiB · 0x08010000</text><text x="669" y="173">4 KiB × 3 页</text>
+    </g>
+    <path d="M532 201v30H292v-30m-7 8 7-8 7 8" fill="none" stroke="#10866a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="412" y="265" fill="#194f43" font-size="16" text-anchor="middle">Bootloader 校验通过后复制到运行区</text>
+    <text x="871" y="268" fill="#355470" font-size="13" text-anchor="end">区域宽度仅为示意</text>
+  </g>
+</svg>

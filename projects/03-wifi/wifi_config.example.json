@@ -1,0 +1,8 @@
+{
+  "wifi_ssid": "",
+  "wifi_password": "",
+  "bemfa_uid": "",
+  "bemfa_topic": "",
+  "bemfa_device_type": 3,
+  "prefer_https_download": false
+}

@@ -1,0 +1,15 @@
+work/
+**/obj/
+**/obj_v2/
+**/dist/
+**/__pycache__/
+**/.mrs/
+**/*.local.*
+**/wifi_config.generated.h
+*.bin
+*.hex
+*.elf
+*.map
+*.zip
+*.dll
+*.exe

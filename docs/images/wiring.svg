@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 302" role="img" aria-labelledby="title description">
+  <title id="title">CH32V307 与 ESP8266 的 USART2 接线</title>
+  <desc id="description">CH32 的 PA2 TX 接 ESP8266 RX。ESP8266 TX 接 CH32 的 PA3 RX。两端共地，使用 3.3 V 逻辑电平。</desc>
+  <rect width="850" height="302" rx="20" fill="#edf5ff"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="29" y="48" font-size="24" font-weight="bold" fill="#112945">USART2 接线</text>
+    <g stroke="#b9cee7" stroke-width="1.5" fill="#fff">
+      <rect x="29" y="73" width="273" height="174" rx="14"/>
+      <rect x="548" y="73" width="273" height="174" rx="14"/>
+    </g>
+    <g font-size="21" font-weight="bold" fill="#112945">
+      <text x="49" y="110">CH32V307</text>
+      <text x="568" y="110">ESP8266</text>
+    </g>
+    <g font-size="16" fill="#2e4b66">
+      <text x="285" y="149" text-anchor="end">PA2 · TX</text><text x="569" y="149">RX</text>
+      <text x="285" y="187" text-anchor="end">PA3 · RX</text><text x="569" y="187">TX</text>
+      <text x="285" y="225" text-anchor="end">GND</text><text x="569" y="225">GND</text>
+      <text x="29" y="278">3.3 V UART 逻辑电平　·　PC3 触发更新　·　USART1（PA9 / PA10）保留给电脑</text>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M302 143h246m-10-8 10 8-10 8" stroke="#2265a6"/>
+      <path d="M548 181H302m10-8-10 8 10 8" stroke="#10866a"/>
+      <path d="M302 219h246" stroke="#6e8193"/>
+    </g>
+  </g>
+</svg>

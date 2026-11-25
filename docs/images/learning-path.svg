@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 262" role="img" aria-labelledby="title description">
+  <title id="title">从 STM32 到 CH32V307 的 OTA 学习历程</title>
+  <desc id="description">先从 B 站学习 STM32 的 Bootloader 与 APP 分区，再在 CH32V307 上依次验证按键预存、串口传输、ESP8266 从巴法云下载。</desc>
+  <rect width="960" height="262" rx="20" fill="#edf5ff"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="28" y="52" fill="#112945" font-size="25" font-weight="bold">从 B 站入门到 CH32V307 板测</text>
+    <text x="28" y="81" fill="#355470" font-size="15">每轮只更换固件来源，逐段验证从 Bootloader 到 APP 的流程</text>
+    <g fill="#fff" stroke="#b9cee7" stroke-width="1.5">
+      <rect x="28" y="111" width="194" height="120" rx="14"/>
+      <rect x="265" y="111" width="194" height="120" rx="14"/>
+      <rect x="502" y="111" width="194" height="120" rx="14"/>
+      <rect x="739" y="111" width="194" height="120" rx="14"/>
+    </g>
+    <g fill="none" stroke="#376290" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M228 170h30m-8-7 8 7-8 7"/>
+      <path d="M465 170h30m-8-7 8 7-8 7"/>
+      <path d="M702 170h30m-8-7 8 7-8 7"/>
+    </g>
+    <g fill="#245b94" font-size="14" font-weight="bold">
+      <text x="44" y="140">学习起点</text><text x="281" y="140">第一阶段</text>
+      <text x="518" y="140">第二阶段</text><text x="755" y="140">第三阶段</text>
+    </g>
+    <g fill="#112945" font-size="19" font-weight="bold">
+      <text x="44" y="173">STM32F103</text><text x="281" y="173">按键更新</text>
+      <text x="518" y="173">串口更新</text><text x="755" y="173">WiFi OTA</text>
+    </g>
+    <g fill="#355470" font-size="14">
+      <text x="44" y="203">Keil 分区与 BIN 导出</text><text x="281" y="203">内部 Flash 预存 V2</text>
+      <text x="518" y="203">电脑分包发送 BIN</text><text x="755" y="203">ESP8266 下载巴法云固件</text>
+    </g>
+  </g>
+</svg>
